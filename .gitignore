@@ -1,0 +1,38 @@
+# 运行产物 / 构建产物（体积大、可再生）
+dist/
+build/
+tools/
+*.exe
+*.pdb
+*.jar
+*.class
+mushroom-finder.iml
+
+# 扫描结果与运行状态（只保留 records.csv 作为汇总）
+grain_runs/
+result_*.csv
+*.log
+*.sec
+grain_state.json
+auto_state*.json
+gpu/test_*.csv
+
+# 第三方库源码（按 README 自行下载 cubiomes）
+cubiomes-master/
+
+# 调试/临时数据
+cal_*.csv
+cmp_*.csv
+lattice_*.csv
+auto_log*.csv
+*.tmp
+*.bak
+
+# 社区种子列表（他人成果，不公开）
+community_seeds.txt
+
+# 系统 / 编辑器
+.idea/
+__pycache__/
+*.pyc
+Thumbs.db
